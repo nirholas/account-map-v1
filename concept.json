@@ -2,7 +2,7 @@
   "slug": "account-map-v1",
   "name": "Account Map V1",
   "kind": "tooling",
-  "description": "Visualize up to 64 inline addresses and detect duplicates rejected by v1 sanitization.",
+  "description": "Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. It does not list addresses or detect duplicates.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

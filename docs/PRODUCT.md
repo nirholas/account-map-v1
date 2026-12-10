@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Visualize up to 64 inline addresses and detect duplicates rejected by v1 sanitization.
+Wrap transaction resource numbers (payload bytes, accounts, instructions, compute units) in a hashed JSON envelope with a fixed Solana transaction v1 `transactionConfig` block and show how it sizes against the 4,096-byte limit. It does not list addresses or detect duplicates.
 
 ## User flow
 
